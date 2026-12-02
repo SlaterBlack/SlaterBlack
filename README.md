@@ -1,4 +1,4 @@
-# Hi, I'm Slater Black 👋
+# Hi, I'm Slater Black
 
 **Software Engineer** based in Brisbane, Australia — building **full-stack web applications**, **custom tooling**, **real-time streaming systems**, and **self-hosted infrastructure**.
 
