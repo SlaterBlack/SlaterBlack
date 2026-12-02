@@ -1,6 +1,6 @@
-# Hi, I'm Slater Black
+# Slater Black
 
-**Software Engineer** based in Brisbane, Australia — specializing in **full-stack web development**, **real-time 3D streaming**, and **Unreal Engine**.
+**Software Engineer** based in Brisbane, Australia — focused on **full-stack web applications**, **custom tooling**, **real-time streaming systems**, and **self-hosted infrastructure**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/slater-black)
 [![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/slater_black)
@@ -8,17 +8,17 @@
 
 ---
 
-### About Me
+### Summary
 
-- 🌐 **Full-Stack & Web Apps:** Architecting, building, and maintaining multi-user web applications for companies—including active production systems and upcoming commercial builds under NDA.
-- 💻 **Currently:** Software Developer at **Ai3D**, working across full-stack web platforms, Unreal Engine Pixel Streaming pipelines, and WebRTC/SFU infrastructure.
-- 🎓 **Education:** Bachelor of Software Engineering (Honours), Griffith University *(Geoff Dromey Award recipient)*.
-- 🧩 **Custom Tooling:** Tailored Python GUI utilities that automate file and media workflows—such as batch-scanning image directories to generate populated CSVs.
-- 🌱 **Tinkering With:** Self-hosted Linux/Docker infrastructure, smart-home hardware (ESP32, mmWave sensors, Home Assistant), and multi-agent AI workflows.
+- **Full-Stack Web Development:** Designing, building, and maintaining multi-user web applications for companies, including live production systems and unreleased commercial projects under NDA.
+- **Current Role:** Software Developer at **Ai3D**, working across full-stack web platforms, low-latency WebRTC streaming pipelines, and real-time 3D systems.
+- **Education:** Bachelor of Software Engineering (Honours), Griffith University (Geoff Dromey Award recipient).
+- **Custom Tooling:** Building bespoke Python GUI applications to automate file and media workflows, such as batch-scanning image directories to generate populated CSV datasets.
+- **Systems & Infrastructure:** Self-hosted Linux and Docker environments, embedded hardware prototyping, and workflow automation.
 
 ---
 
-### Tech Stack
+### Technical Stack
 
 **Languages**  
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -30,14 +30,14 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Frameworks, Engines & Streaming**  
+**Frameworks, Streaming & Tooling**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
 ![Python GUI Tools](https://img.shields.io/badge/Python_GUI_Tools-3776AB?style=flat-square&logo=python&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
 
 **Infrastructure & Tools**  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
