@@ -3,9 +3,6 @@
 **Software Engineer** based in Brisbane, Australia — focused on **full-stack web applications**, **custom tooling**, **real-time streaming systems**, and **self-hosted infrastructure**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/slater-black)
-[![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/slater_black)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SlaterBlack)
-
 ---
 
 ### Summary
