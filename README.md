@@ -1,4 +1,4 @@
-# Hi, I'm Slater Black 👋
+# Hi, I'm Slater Black
 
 **Software Engineer** based in Brisbane, Australia — specializing in **full-stack web development**, **real-time 3D streaming**, and **Unreal Engine**.
 
