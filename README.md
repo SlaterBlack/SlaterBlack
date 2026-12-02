@@ -50,6 +50,6 @@
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SlaterBlack&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SlaterBlack&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="155" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=SlaterBlack&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="155" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SlaterBlack&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="155" alt="Top Languages" />
 </div>
